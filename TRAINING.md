@@ -1,5 +1,9 @@
 # TRAINING — train the gesture model on the RTX 4090 box
 
+> **Note, December 2026:** The branches `model-sat-am`, `recall-data-1` and `recall-data-2` are no longer public,
+> because they held microphone recordings of people. The commands below that use them don't work any more.
+> If you work on this project and need the data, ask Mahimn.
+
 For Lance: everything needed to train the gesture model on the 4090 machine without help, and hand
 the model back to the demo laptop. Every command is given for **Windows (PowerShell)** and
 **Linux**; run them from the repo folder.

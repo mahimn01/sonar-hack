@@ -1,5 +1,9 @@
 # Handoff for Lance's RTX 4090 box: gesture recall work
 
+> **Note, December 2026:** The branches `model-sat-am`, `recall-data-1` and `recall-data-2` are no longer public,
+> because they held microphone recordings of people. The commands below that use them don't work any more.
+> If you work on this project and need the data, ask Mahimn.
+
 For Lance (and Lance's bot). Run the steps in order, from the repo folder on the 4090 box
 (`C:\Users\lance\sonar-hack`). Commit as yourself, no AI attribution lines. Every step says how long it takes
 and exactly what to push back.
